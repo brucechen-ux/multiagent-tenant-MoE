@@ -1,0 +1,6 @@
+requests=269681
+sessions=231919
+coder_requests=43011
+thinking_requests=10812
+traceA_requests=43058
+traceB_requests=172800

@@ -1,0 +1,8 @@
+timeline_seconds=7200
+qps_includes_zero_request_seconds=true
+arrival_tokens=input_tokens+output_tokens assigned to request arrival second
+session_concurrency=from first to last observed request; single-turn session counts for one second
+coder: requests=43011, sessions=26406, multi_turn_session_share=25.3465%
+thinking: requests=10812, sessions=9612, multi_turn_session_share=5.2955%
+traceA: requests=43058, sessions=23101, multi_turn_session_share=39.0113%
+traceB: requests=172800, sessions=172800, multi_turn_session_share=0.0000%

@@ -1,0 +1,5 @@
+raw/
+intermediate/
+__pycache__/
+*.pyc
+*.tmp
